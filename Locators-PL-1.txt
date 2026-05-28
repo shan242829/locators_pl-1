@@ -1,0 +1,86 @@
+Pharmacy page
+-------------
+
+pharmacy link --> //a[span[@data-target='#Pharmacy']]
+order link --> //a[contains(@href, "#/Pharmacy/Order") and contains(@class, "ng-star-inserted")]
+Add new good receipt button --> //button[contains(text(), "Add New Good Receipt")]
+Print receipt button --> //button[contains(text(), "rint Receipt")]
+Add new item button --> //button[contains(text(), "Add New Item")]
+Item name field --> //input[contains(@id, "txt_ItemName")]
+Batch no field --> //input[contains(@id, "txt_BatchNo")]
+Item qty field --> //input[contains(@id, "ItemQTy")]
+Rate field --> //input[contains(@id, "GRItemPrice")]
+Save button --> //button[contains(text(), "Save")]
+Supplier name field --> //input[contains(@id, "SupplierName")]
+invoice field --> //input[contains(@id, "InvoiceId")]
+success msg --> //div[contains(@class, "msgbox-success")]
+Supplier name --> //input[contains(@value-property-name, "SupplierName")]
+
+
+Doctors page
+------------
+
+Doctor link --> //a[span[@data-target='#Doctor']]
+Inpatient department tab --> //a[contains(text(), "In Patient Department")]
+search bar --> (//div[@class='page-items'])[3]/following-sibling::div/input
+Order dropdown --> //select[contains(@id, "departmentlist")] ----------------------> doubt!!
+imagingactionbutton --> //a[@class='d-icon icon-imaging']
+search order item --> //input[contains(@aria-label, "search")]
+proceed button --> //button[contains(text(), "Proceed") and contains(@class, "btn blue btn-sm right")]
+sign button --> //button[contains(text(), "Sign")]
+success msg --> //div[contains(@class, "msgbox-success")]
+
+
+Login page
+----------
+
+userinput --> //input[contains(@id, "username_id")]
+password input --> //input[contains(@id, "password")]
+login button --> //button[contains(@id, "login")]
+success msg --> //div[contains(@class, "alert-success")]
+error msg --> //div[contains(@class, "alert-danger")]
+admin --> //li[contains(@class, 'dropdown-user')]/a[contains(@class, 'dropdown-toggle')]
+logout --> //a[i[contains(@class, 'icon-key')]]
+
+
+Maternity page
+--------------
+
+Maternity link --> //a[span[@data-target='#Maternity']]
+report link --> //a[contains(text(), " Reports ")]
+maternity allowance report --> //a[contains(@href, "#/Maternity/Reports/MaternityAllowance")]
+from date --> //td[contains(text(), 'From:')]/following-sibling::td[1]//input[@id='date']
+show report btn --> //button[contains(text(), " Show Report ")]
+data type --> 
+
+
+
+
+Medical Record Page
+-------------------
+medical record page --> //a[span[@data-target='#MedicalRecords']]
+mroutpatient link --> //a[contains(text() ," MR Outpatient List ")]
+ok button --> //button[contains(text(), " OK ")]
+search --> //input[contains(@id ,"quickFilterInput")]
+from date --> //td[contains(text(), 'From:')]/following-sibling::td[1]//input[@id='date']
+
+
+Radiology page
+--------------
+radiology tab --> //a[contains(@class, 'left-nav-active') and span[text()='Radiology']]
+list requests --> //li[contains(@class, 'ng-star-inserted')]/a[contains(@class, 'link3-active')]
+filter dropdown --> //imaging-type-selector/select
+from date --> //td[contains(text(), 'From:')]/following-sibling::td[1]//input[@id='date']
+To date --> //td[contains(text(), 'To:')]/following-sibling::td[1]//input[@id='date']
+ok button --> //button[contains(text(), " OK ")]
+date range dropdown --> //span[contains(@class, 'icon-range-ddl') and contains(@class, 'dropdown-toggle')]
+last 3 months --> //a[text()='Last 3 Months']
+date cells -->
+
+
+Substore page
+-------------
+substore link --> //a[@href='#/WardSupply' and contains(@class, 'left-nav-active')]
+select substore --> //div[contains(@class, 'row')]/div[contains(@class, 'col-md-3')][4]
+inventory requisition --> //a[contains(text(), "Inventory Requisition")]
+inventory --> //a[contains(text(), " Inventory ")]
